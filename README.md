@@ -334,6 +334,4 @@ If a location does not have an employee, the employee_name column displays NULL.
 
 ## 5. Conclusion
 
-Successfully completed MySQL Assignment 2 – Querying Data.
-
 This assignment helped me practice SQL queries for retrieving, filtering, sorting, grouping and analyzing employee data. I also worked with aggregate functions and different JOIN operations to retrieve related information from multiple tables.
